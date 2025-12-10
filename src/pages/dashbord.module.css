@@ -1,0 +1,119 @@
+
+.dashbord_search input{
+    text-align: right;
+    width: 1140px;
+    height: 68px;
+    position: fixed;
+    top: 28px;
+    left: 150px;
+    border-radius: 16px;
+    padding-right: 30px;
+}
+.searchIcon{
+    position: fixed;
+    top:55px ;
+    left:1300px ;
+}
+
+.logout{
+    position: fixed;
+    top: 55px;
+    left: 170px;
+    z-index: 22;
+    cursor: pointer;
+    
+}
+.dashbord{
+    display: flex;
+    justify-content: space-between;
+   
+   
+}
+.dashbord button{
+    width: 132px;
+    height: 45px;
+    border-radius: 10px;
+    color: white;
+    background-color: #55a3f0;
+    padding: 10px;
+     margin-top: 138px;
+     border: none;
+     cursor: pointer;
+}
+
+.dashbord_manage{
+    display: flex;
+    gap: 10px;
+  margin-top: 137px;
+}
+
+.dashbord_manage img{
+    width: 30px;
+    height: 30px;
+    margin-top: 10px;
+}
+
+.dashbord_table{
+    width: 1240px;
+    height: 737 px;
+    border-radius: 30px;
+    background-color: white;
+    border: 1px;
+    margin:  0 auto;
+    border-collapse: collapse;
+    overflow: hidden;
+  
+
+}   
+
+.dashbord_table table{
+    width: 1240px;
+    height: 200px;
+    border-radius: 30px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    /* table-layout: fixed; */
+    border: 1px solid #f5f0f0;
+   
+    
+}
+.dashbord_table  table thead {
+    background-color: #e4e4e4;
+    width: 1240px;
+  /* padding: 20px; */
+  border-radius: 30px;
+  
+}
+/* .dashbord_table tbody{
+    width: 1240px;
+} */
+
+.dashbord_table thead th{
+    border-bottom: 1px solid #f5f0f0 ;
+    padding: 20px;
+    background-color: #e4e4e4;
+    text-align: right;
+    
+}
+
+
+.dashbord_table tbody td{
+    border-bottom: 1px solid #f5f0f0 ;
+    padding: 20px;
+    /* width: 1240px; */
+    text-align: right;
+}
+
+/* .dashbord_table tbody td :last-child{
+ 
+  border: none;
+} */
+
+.editlogo{
+    color: green;
+    border: none;
+}
+.deletelogo{
+    color: red;
+    border: none;
+}
